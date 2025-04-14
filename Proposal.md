@@ -20,7 +20,7 @@ After gaining victory, the winning team is given the opportunity to unlock epic 
 ### End Date
 
 ### Justification
-Read the design justification [here](project_justification.md).
+Read the design justification [here](Project_Justification).
 
 ---
 
