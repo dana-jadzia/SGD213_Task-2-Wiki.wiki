@@ -1,4 +1,3 @@
-# TOP HEADING
 
 You should consider 3 different architecture options in here.
 
@@ -8,5 +7,11 @@ You should also justify your thinking.
 
 Hot tip: use our text book for guidance.
 
-## Dummy Heading
+## Option 1
+Fill this with information.
+
+## Option 2
+Fill this with information.
+
+## Option 3
 Fill this with information.
