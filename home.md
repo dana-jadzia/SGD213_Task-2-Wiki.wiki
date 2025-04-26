@@ -1,14 +1,14 @@
 # SGD213 Client Requirements Specification 
 
 This wiki discusses the client requirements for the <PROJECT_NAME> project.
-This project is being completed by <TEAM_NAME> for <CLIENT_NAME>.
+This project is being completed by **Adjective Noun Games** for <CLIENT_NAME>.
 The handover date for the project is the XXth of YY. Add something
 
 ## The Team
 
-* Alicia Parkinson 
-* Dana Mison
-* Melody Maddock
+* Alicia Parkinson abp015@student.usc.edu.au
+* Dana Mison djm067@student.usc.edu.au
+* Melody Maddock M_M337@student.usc.edu.au
 
 
 ## Proposal
