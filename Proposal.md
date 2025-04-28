@@ -22,7 +22,7 @@ This is just the start of an amazing FPS game.
 1st of June 2025
 
 ### Justification
-Read the design justification [here](Project_Justification).
+Read the design justification [here](Project-Justification).
 
 ---
 
