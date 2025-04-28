@@ -5,10 +5,10 @@
 
 ### Brief
 [//]: # (What was the client's brief?)
-The client is seeking a proof of concept for a game that is simple, yet a leader in its class
-* Users should be drawn to the game by its eye-catching visuals
-* The audio in the game should be exciting and drive the player's emotion
+The client, Daniell is seeking a proof of concept for a simple yet entertaining FPS game that can be used as a template to provide to classes as a starting point and demonstration. 
+* Users should be drawn to the game by its catchy name, fun theme, and engaging gameplay
 * The gameplay should be fast-paced, quick to gain feedback and quick to retry
+* Gameplay is prioritised over art style; simple geometry and attractive colour palettes will be used
 
 ### Communication
 * When do you need this prototype by?
@@ -104,13 +104,17 @@ The client is seeking a proof of concept for a game that is simple, yet a leader
 
 ### Constraints
 [//]: # (What are the constraints of this project)
-* We have a tight timeframe, so we will need to make fast decisions, which may be less than perfect
+* We have a tight 5-week timeframe, so we will need to make fast decisions, which may be less than perfect
 
 ---
 
 ## Justification
-We really like the mention of "silly games catch people's eyes". So we took your suggestion of dragons and built on it with alliteration as a starting point. We went through many ideas, but finally came up with a title called "Donuts, Daggers & Dragons.
+[//]: # (Explain your design decisions in regards to the client's requirements.)
+We really liked the classic FPS games, such as Halo and Doom, that the client referenced. To follow the same style we focused on fast, responsive movement, weapon switching with a grenade, and a simple enemy AI that patrols and faces the player. The design was kept minimal and modular so that the template is easy to teach from and to expand further.
+
+Example: We really like the mention of "silly games catch people's eyes". So we took your suggestion of dragons and built on it with alliteration as a starting point. We went through many ideas, but finally came up with a title called "Donuts, Daggers & Dragons.
 
 The name along was enough to get conversation happening, and we soon found ourselves thinking of countless, comical and enjoyable scenarios stemming from the title.
 
-etc. Explain your design decisions in regards to the client's requirements.
+
+
