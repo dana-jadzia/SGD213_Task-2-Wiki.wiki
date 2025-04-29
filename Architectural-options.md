@@ -38,3 +38,20 @@ Inheritance is not always ideal, as:
 - The inflexibility of architecture can make it difficult to mix and match behaviours without relying on multiple inheritances.
  
 ## Interfaces
+
+Interface architecture is an object-oriented approach to programming in which interfaces define a contract that classes agree to fulfil. An interface is a special type of abstract or template that contains only declarations of methods, without providing any implementation. A class that implements an interface must provide definitions for all the methods declared by the interface. Unlike inheritance architecture, a class can implement multiple interfaces, making for a much more flexible architecture, capable of defining unrelated behaviours. 
+
+Interfaces are commonly used as multiple classes can implement an interface without any one of them knowing about or being affected by the other. This makes updating and changing code much easier and safer, as the class implements the interface and executes the code without affecting other classes.
+
+Interfaces are beneficial for:
+
+- Making code easier to maintain, restructure and test as it is modular.
+- Interfaces guarantee that classes will implement specific methods and properties
+- Classes interact directly with the interface and are not affected by each other.
+- Classes can enact multiple behaviours and capabilities, as there is no limit on how many Interfaces can be implemented.
+
+Unfortunately, Interfaces aren't always useful as:
+
+- Overuse of interfaces can cause unnecessary confusion.
+- A lack of freedom in how a class implements an interface can interfere with the class's intended purpose
+- Interfaces don't share implementation, forcing each class to write its own logic, potentially leading to duplicate code.
