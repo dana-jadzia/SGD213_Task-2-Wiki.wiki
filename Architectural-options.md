@@ -23,6 +23,8 @@ However, there are disadvantages:
  
 Inheritance architecture is an object-oriented programming design approach that structures classes in a hierarchy, with children inheriting behaviour and functionality from a parent class. Classes within Unity typically derive from MonoBehaviour. If a child class inherits from a parent that already uses MonoBehaviour, it will automatically be passed down the inheritance chain. For example, a cat is a child of the class Feline, which is a child of the class Animal, etc.
 
+Inheritance programming is most often used when a game features various types of characters with shared behaviour and characteristics that can be grouped into branches of an inheritance tree. However, inheritance is not ideal if a game object requires functionality from multiple, unrelated branches.
+
 This design approach is beneficial for streamlining development through:
 
 - Logical hierarchy making the structure of the code easier to follow
