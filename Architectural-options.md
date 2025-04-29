@@ -25,7 +25,7 @@ Inheritance architecture is an object-oriented programming design approach that 
 
 This design approach is beneficial for streamlining development through:
 
-- Logical hierarchy makes the structure of the code easier to follow
+- Logical hierarchy making the structure of the code easier to follow
 - Parent and Child classes/objects can be treated interchangeably in many cases
 - Shared code living in one place (the parent), reducing duplicate code.
 
