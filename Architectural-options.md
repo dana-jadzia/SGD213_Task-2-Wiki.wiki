@@ -8,7 +8,6 @@ Within game development, component architecture is used to separate tasks into s
  
 This design approach has several benefits, including:
  
- 
 - Each class/component is focused and easy to understand.
 - Components are easy to modify, extend, or replace.
 - Well-designed components can be reused across different projects.
@@ -22,6 +21,18 @@ However, there are disadvantages:
  
 ## Inheritance
  
-parent classes
+Inheritance architecture is an object-oriented programming design approach that structures classes in a hierarchy, with children inheriting behaviour and functionality from a parent class. Classes within Unity typically derive from MonoBehaviour. If a child class inherits from a parent that already uses MonoBehaviour, it will automatically be passed down the inheritance chain. For example, a cat is a child of the class Feline, which is a child of the class Animal, etc.
+
+This design approach is beneficial for streamlining development through:
+
+- Logical hierarchy makes the structure of the code easier to follow
+- Parent and Child classes/objects can be treated interchangeably in many cases
+- Shared code living in one place (the parent), reducing duplicate code.
+
+Inheritance is not always ideal, as:
+
+- Changes to the parent can ripple throughout all child classes.
+- Deep and complex hierarchies can become difficult to manage.
+- The inflexibility of architecture can make it difficult to mix and match behaviours without relying on multiple inheritances.
  
 ## Interfaces
