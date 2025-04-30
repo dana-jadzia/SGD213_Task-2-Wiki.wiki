@@ -85,19 +85,6 @@ The client, Daniell is seeking a proof of concept for a simple yet entertaining 
 - Regular communication between team members to ensure clarity on the project outcomes, along with a Trello board to track tasks and progress.
 - Task priority list to ensure the most essential aspects are delivered.
 
-### Risks
-[//]: # (What are the risks of this project)
-* Unity and C# are excellent prototyping tools, but working quickly often means less than perfect code
-    * Project may not be fit for use in further development
-    * Bugs may be present in prototype due to the short turn-around
-    * Working quickly is error-prone
-
-### Risk Management
-[//]: # (How are you managing the mentioned risks)
-* All coding will aim to be designed in an extensible manner
-* Testing will be undertaken throughout prototype development
-* Using source control we will ensure our code is safe and usable at all times
-
 ---
 
 ## Constraints
