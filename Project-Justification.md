@@ -1,16 +1,16 @@
 
 [//]: # (This section is an example of justifying your design and development decisions.)
 
-## Overview
+# Overview
 
-### Brief
+## Brief
 [//]: # (What was the client's brief?)
 The client, Daniell is seeking a proof of concept for a simple yet entertaining FPS game that can be used as a template to provide to classes as a starting point and demonstration. 
 * Users should be drawn to the game by its catchy name, fun theme, and engaging gameplay
 * The gameplay should be fast-paced, quick to gain feedback and quick to retry
 * Gameplay is prioritised over art style; simple geometry and attractive colour palettes will be used
 
-### Communication
+## Communication
 * When do you need this prototype by?
 > I need the prototype by Friday Week 13.
 
@@ -93,7 +93,7 @@ The client, Daniell is seeking a proof of concept for a simple yet entertaining 
 
 ---
 
-## Justification
+# Justification
 [//]: # (Explain your design decisions in regards to the client's requirements.)
 We really liked the classic FPS games, such as Halo and Doom, that the client referenced. To follow the same style we focused on fast, responsive movement, weapon switching with a grenade, and a simple enemy AI that patrols and faces the player. The design was kept minimal and modular so that the template is easy to teach from and to expand further.
 
