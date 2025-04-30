@@ -1,7 +1,9 @@
 
 [//]: # (This section is an example of justifying your design and development decisions.)
 
-# Brief
+#Overview
+
+## Brief
 [//]: # (What was the client's brief?)
 The client, Daniell is seeking a proof of concept for a simple yet entertaining FPS game that can be used as a template to provide to classes as a starting point and demonstration. 
 * Users should be drawn to the game by its catchy name, fun theme, and engaging gameplay
