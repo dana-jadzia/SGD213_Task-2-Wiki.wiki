@@ -1,9 +1,7 @@
 
 [//]: # (This section is an example of justifying your design and development decisions.)
 
-# Overview
-
-## Brief
+# Brief
 [//]: # (What was the client's brief?)
 The client, Daniell is seeking a proof of concept for a simple yet entertaining FPS game that can be used as a template to provide to classes as a starting point and demonstration. 
 * Users should be drawn to the game by its catchy name, fun theme, and engaging gameplay
@@ -28,9 +26,9 @@ The client, Daniell is seeking a proof of concept for a simple yet entertaining 
 
 ---
 
-## Project Understanding
+# Project Understanding
 
-### Requirements
+## Requirements
 [//]: # (What are the requirements of the finished project?)
 * The client needs the product in 5 weeks.
 * Two weapons that the player can switch between
@@ -46,7 +44,7 @@ The client, Daniell is seeking a proof of concept for a simple yet entertaining 
 * People should be drawn to the game by its appearance and design
     * Therefore, the game needs a catchy name and a fun style
 
-### Expectations
+## Expectations
 [//]: # (What are the client's expectations?)
 * The project is delivered on time
 * Weekly updates on progress
@@ -59,7 +57,7 @@ The client, Daniell is seeking a proof of concept for a simple yet entertaining 
     * Can use basic geometry
     * Should still look aesthetically pleasing using colour palettes
 
-### Assumptions
+## Assumptions
 [//]: # (What are you assuming based on client responses)
 * UI art does not need to be high quality, will use basic Unity UI sprites
 * Particles will be important, but since we shouldn't spend time on art, we will use standard assets or free particle assets
