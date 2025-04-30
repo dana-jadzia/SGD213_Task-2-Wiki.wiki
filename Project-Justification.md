@@ -65,8 +65,7 @@ The client, Daniell is seeking a proof of concept for a simple yet entertaining 
 * Particles will be important, but since we shouldn't spend time on art, we will use standard assets or free particle assets
 
 ---
-## Risks
-# Project Risks 
+# Risks and Constraints
  
 ## Risk Identification
  
@@ -85,11 +84,8 @@ The client, Daniell is seeking a proof of concept for a simple yet entertaining 
 - Regular communication between team members to ensure clarity on the project outcomes, along with a Trello board to track tasks and progress.
 - Task priority list to ensure the most essential aspects are delivered.
 
----
-
 ## Constraints
 
-### Constraints
 [//]: # (What are the constraints of this project)
 * We have a tight 5-week timeframe, so we will need to make fast decisions, which may be less than perfect
 
