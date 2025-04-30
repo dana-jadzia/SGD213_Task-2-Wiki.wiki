@@ -87,7 +87,9 @@ The client, Daniell is seeking a proof of concept for a simple yet entertaining 
 ## Constraints
 
 [//]: # (What are the constraints of this project)
-* We have a tight 5-week timeframe, so we will need to make fast decisions, which may be less than perfect
+- We have a tight 5-week timeframe, so we will need to make fast decisions, which may be less than perfect.
+- Lack of experience with C# and Unity could pose an issue with team members skills and knowledge surrounding programming.
+
 
 ---
 
