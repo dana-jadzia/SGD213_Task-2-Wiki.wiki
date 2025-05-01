@@ -1,4 +1,4 @@
-#Summary
+# Summary
 
 WRITE SOMETHING HERE
 
@@ -60,6 +60,6 @@ Unfortunately, Interfaces aren't always useful as:
 - A lack of freedom in how a class implements an interface can interfere with the class's intended purpose
 - Interfaces don't share implementation, forcing each class to write its own logic, potentially leading to duplicate code.
 
-#Chosen Architecture
+# Chosen Architecture
 
 WRITE SOMETHING HERE
