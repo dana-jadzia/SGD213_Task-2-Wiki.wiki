@@ -1,6 +1,6 @@
 # Summary
 
-WRITE SOMETHING HERE
+For the development of this project, we must first consider all the available options to ensure our code is developed to an effective and professional standard that is easily accessible to programmers who may work on it in the future. 
 
 # Options For Consideration
  
