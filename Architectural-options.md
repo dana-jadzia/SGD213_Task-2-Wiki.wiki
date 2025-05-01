@@ -4,7 +4,7 @@ WRITE SOMETHING HERE
 
 # Options For Consideration
  
-## Component
+### Component
  
 Component architecture is a single-responsibility design approach that structures software into self-contained components that each handle one distinct part of the program behaviour. Each component is designed to be modular and reusable, encapsulating a specific piece of functionality that interacts with other components through well-defined, optional interfaces.
  
@@ -23,7 +23,7 @@ However, there are disadvantages:
 - More components can sometimes mean more processing at runtime.
 - Not all tasks break down cleanly into components—forcing it can lead to code duplication or convoluted logic.
  
-## Inheritance
+### Inheritance
  
 Inheritance architecture is an object-oriented programming design approach that structures classes in a hierarchy, with children inheriting behaviour and functionality from a parent class. Classes within Unity typically derive from MonoBehaviour. If a child class inherits from a parent that already uses MonoBehaviour, it will automatically be passed down the inheritance chain. For example, a cat is a child of the class Feline, which is a child of the class Animal, etc.
 
@@ -41,7 +41,7 @@ Inheritance is not always ideal, as:
 - Deep and complex hierarchies can become difficult to manage.
 - The inflexibility of architecture can make it difficult to mix and match behaviours without relying on multiple inheritances.
  
-## Interfaces
+### Interfaces
 
 Interface architecture is an object-oriented approach to programming in which interfaces define a contract that classes agree to fulfil. An interface is a special type of abstract or template that contains only declarations of methods, without providing any implementation. A class that implements an interface must provide definitions for all the methods declared by the interface. Unlike inheritance architecture, a class can implement multiple interfaces, making for a much more flexible architecture, capable of defining unrelated behaviours. 
 
