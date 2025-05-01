@@ -3,14 +3,14 @@
 
 # Overview
 
-## Brief
+### Brief
 [//]: # (What was the client's brief?)
 The client, Daniell is seeking a proof of concept for a simple yet entertaining FPS game that can be used as a template to provide to prospective programmers as a starting point for demonstrating correct programming processes. 
 * Users should be drawn to the game by its catchy name, fun theme, and engaging gameplay
 * The gameplay should be fast-paced, quick to gain feedback and quick to retry
 * Gameplay is prioritised over art style; simple geometry and attractive colour palettes will be used
 
-## Communication
+### Communication
 * When do you need this prototype by?
 > I need the prototype by Friday Week 13.
 
@@ -30,7 +30,7 @@ The client, Daniell is seeking a proof of concept for a simple yet entertaining 
 
 # Project Understanding
 
-## Requirements
+### Requirements
 [//]: # (What are the requirements of the finished project?)
 * The client needs the product in 5 weeks.
 * Two weapons that the player can switch between
@@ -46,7 +46,7 @@ The client, Daniell is seeking a proof of concept for a simple yet entertaining 
 * People should be drawn to the game by its appearance and design
     * Therefore, the game needs a catchy name and a fun style
 
-## Expectations
+### Expectations
 [//]: # (What are the client's expectations?)
 * The project is delivered on time
 * Weekly updates on progress
@@ -59,7 +59,7 @@ The client, Daniell is seeking a proof of concept for a simple yet entertaining 
     * Can use basic geometry
     * Should still look aesthetically pleasing using colour palettes
 
-## Assumptions
+### Assumptions
 [//]: # (What are you assuming based on client responses)
 * UI art does not need to be high quality, will use basic Unity UI sprites
 * Particles will be important, but since we shouldn't spend time on art, we will use standard assets or free particle assets
@@ -67,7 +67,7 @@ The client, Daniell is seeking a proof of concept for a simple yet entertaining 
 ---
 # Risks and Constraints
  
-## Risk Identification
+### Risk Identification
  
 - The project is corrupted, or branches cannot be pushed, resulting in a rollback and potential loss of work.
 - Working with a group may cause miscommunication issues.
@@ -76,7 +76,7 @@ The client, Daniell is seeking a proof of concept for a simple yet entertaining 
 - The client is unclear about their desired outcomes of the project.
 - Team members are unable to complete their work due to unforeseen circumstances.
 
-## Risk Management
+### Risk Management
  
 - Create approval requirements in source control to stop unapproved merge requests. Using source control to roll back if changes cause corruption to the work.
 - Regular communication between team members to ensure everyone is clear on the project tasks and goals.
@@ -84,7 +84,7 @@ The client, Daniell is seeking a proof of concept for a simple yet entertaining 
 - Regular communication between team members to ensure clarity on the project outcomes, along with a Trello board to track tasks and progress.
 - Task priority list to ensure the most essential aspects are delivered.
 
-## Constraints
+### Constraints
 
 [//]: # (What are the constraints of this project)
 - We have a tight 5-week timeframe, so we will need to make fast decisions, which may be less than perfect.
