@@ -5,7 +5,7 @@
 
 ## Brief
 [//]: # (What was the client's brief?)
-The client, Daniell is seeking a proof of concept for a simple yet entertaining FPS game that can be used as a template to provide to classes as a starting point and demonstration. 
+The client, Daniell is seeking a proof of concept for a simple yet entertaining FPS game that can be used as a template to provide to prospective programmers as a starting point for demonstrating correct programming processes. 
 * Users should be drawn to the game by its catchy name, fun theme, and engaging gameplay
 * The gameplay should be fast-paced, quick to gain feedback and quick to retry
 * Gameplay is prioritised over art style; simple geometry and attractive colour palettes will be used
