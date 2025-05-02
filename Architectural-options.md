@@ -1,6 +1,6 @@
 # Summary
 
-For the development of this project, we must first consider all the available options to ensure our code is developed to an effective and professional standard that is easily accessible to programmers who may work on it in the future. 
+Code is constantly evolving, so we must ensure it is adaptable, maintainable, and easy to understand. To do this, we must first consider all available architectural options, as each approach comes with its benefits and disadvantages. We also want multiple developers to be able to work on this codebase throughout the project lifecycle.
 
 # Options For Consideration
  
