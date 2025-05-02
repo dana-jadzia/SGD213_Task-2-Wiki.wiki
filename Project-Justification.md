@@ -33,16 +33,30 @@ The client, Daniell is seeking a proof of concept for a simple yet entertaining 
 ### Requirements
 [//]: # (What are the requirements of the finished project?)
 * The client needs the product in 5 weeks.
-* Two weapons that the player can switch between
+* The game must be in full 3D
+* Two weapons that the player starts with and can switch between
+    * A variety of base weapons can be created for the prototype, such as SMGs and sniper rifles
+    * Weapons should have limited ammo, with pickups available to increase their ammo
+    * The player should reload automatically
 * Implement grenade mechanics
+    * The player should be able to throw grenades with a specific input
+    * The player has a limited number of grenades that can be replenished via pickups
+    * The class should allow for easy creation of different grenade types by adjusting the variables such as bounce behaviour, detonation triggers, and area of effect
+* The weapons should be general templates with customizable properties within the Unity editor for easy adjustment
 * Basic AI enemy features
-    * Enemies will patrol and face the player when in range
-* Responsive player movement and aesthetically looking UI
+    * Enemies will patrol by wandering around and following a predefined path
+    * Enemies will detect and face the player when entering their cone of vision. This cone of vision should be easily adjusted in the editor
+* Aesthetically looking UI with basic FPS features like health, ammo, and crosshairs
+* Responsive player movement, allowing the player to jump, however, sprinting and crouching are **not** required
+* A start menu and an in-game pause menu are required
 * Gameplay should be fast-paced and engaging to keep players immersed
 * Individual game rounds should be short to maintain interest
 * The game runs smoothly and as intended 
 * The game and player should be quick to restart on death
+* The player should **not** be able to escape the level geometry into out-of-bounds area, however, obstacles can be added
 * Continuous feedback and communication are major points
+* Modular and extendable code base to act as a basic FPS template
+* Exposed variables within the editor for easy and future adjustments
 * People should be drawn to the game by its appearance and design
     * Therefore, the game needs a catchy name and a fun style
 
@@ -52,17 +66,27 @@ The client, Daniell is seeking a proof of concept for a simple yet entertaining 
 * Weekly updates on progress
 * Communication with the client when design issues are encountered
 * Quality transparent project management
-* Modular and reusable codebase to act as a basic FPS template
+* A pickup spawner is expected to allow ammo and grenade pickups
+    * These should either be placed in the level or spawned randomly over time
+    * The pickups should be interactable by the player through basic walkover interactions
+* Keyboard and mouse are the default controls and should **not** be rebinding keys in-game
+* The level should showcase a basic FPS game and does **not** require a quest system
+* Asset creation is **not** required
+* Does **not** require a melee attack
 * Does **not** require audio
 * Does **not** require the enemy to shoot back
-* Does **not** require high quality art
+* Does **not** require high-quality art or animation
     * Can use basic geometry
     * Should still look aesthetically pleasing using colour palettes
+    * Basic placeholder assets can be used, and basic capsules are sufficient
 
 ### Assumptions
 [//]: # (What are you assuming based on client responses)
 * UI art does not need to be high quality, will use basic Unity UI sprites
 * Particles will be important, but since we shouldn't spend time on art, we will use standard assets or free particle assets
+* Players will know the basic movement and controls for a FPS game, therefore, a tutorial is **not** required, although a simple control document should be included for the prototype
+* The player is **not** required to pick up weapons beyond the initial two they start with
+* The project will consist of one level to showcase the implemented systems and the basics of a FPS game
 
 ---
 # Risks and Constraints
