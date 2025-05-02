@@ -4,8 +4,8 @@
 # SGD213 Client Requirements Specification
 
 This wiki discusses the client requirements for the <PROJECT_NAME> project.
-This project is being completed by **Adjective Noun Games** for <CLIENT_NAME>.
-The handover date for the project is the XXth of YY. Add something
+This project is being completed by **Adjective Noun Games** for Daniell.
+The handover date for the project is the 1st of June 2025. Add something
 
 
 ## The Team
