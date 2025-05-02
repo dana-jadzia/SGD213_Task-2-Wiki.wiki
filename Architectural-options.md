@@ -1,6 +1,6 @@
 # Summary
 
-Code is constantly evolving, so we must ensure it is adaptable, maintainable, and easy to understand, allowing multiple developers to work on this codebase throughout the project lifecycle. To do this, we must first consider all available architectural options, as each approach comes with its benefits and disadvantages. 
+Code is constantly evolving, so we must ensure it is adaptable, maintainable, and easy to understand, allowing multiple developers to work on the codebase throughout the project's lifecycle. To do this, we must first consider all available architectural options, as each approach comes with its benefits and disadvantages. 
 
 # Options For Consideration
  
