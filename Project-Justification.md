@@ -132,11 +132,8 @@ The client, Daniell is seeking a proof of concept for a simple yet entertaining 
 
 # Justification
 [//]: # (Explain your design decisions in regards to the client's requirements.)
-We really liked the classic FPS games, such as Halo and Doom, that the client referenced. To follow the same style we focused on fast, responsive movement, weapon switching with a grenade, and a simple enemy AI that patrols and faces the player. The design was kept minimal and modular so that the template is easy to teach from and to expand further.
+We really like the classic FPS games, such as Halo and Doom, that the client referenced. To follow the same style, we focused on a fast-paced gameplay that incorporated responsive movement, weapon switching, grenades, and a simple enemy AI that patrols and faces the player. The design was kept minimal and modular so that the template is perfect to teach from, easily editable and customisable, and great for future expansion. Rather than focusing on art and assets, we used basic geometry and placeholder assets with a simple UI menu so that the game is fully playable from start to end, even as a prototype.
 
-Example: We really like the mention of "silly games catch people's eyes". So we took your suggestion of dragons and built on it with alliteration as a starting point. We went through many ideas, but finally came up with a title called "Donuts, Daggers & Dragons.
-
-The name along was enough to get conversation happening, and we soon found ourselves thinking of countless, comical and enjoyable scenarios stemming from the title.
 
 
 
