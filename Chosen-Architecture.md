@@ -6,5 +6,8 @@ You only need UML images in this section.
 
 Justify why you chose it.
 
-## Dummy Heading
-Fill this with information.
+![](https://raw.githubusercontent.com/dana-jadzia/SGD213_Task-2-Wiki/refs/heads/main/Entities.drawio.png)
+
+![](https://raw.githubusercontent.com/dana-jadzia/SGD213_Task-2-Wiki/refs/heads/main/AI%20StateMachine-ClassDiagram.drawio.png)
+
+![](https://raw.githubusercontent.com/dana-jadzia/SGD213_Task-2-Wiki/refs/heads/main/game-process-flow.drawio.png)
