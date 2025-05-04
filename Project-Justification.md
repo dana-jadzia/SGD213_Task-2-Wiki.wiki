@@ -9,22 +9,35 @@ The client, Daniell is seeking a proof of concept for a simple yet entertaining 
 * Users should be drawn to the game by its catchy name, fun theme, and engaging gameplay
 * The gameplay should be fast-paced, quick to gain feedback and quick to retry
 * Gameplay is prioritised over art style; simple geometry and attractive colour palettes will be used
+* The game should be a FPS template, that is ideal for providing to a class, that has 2 weapons, grenades, pick-ups and enemies that wander around
 
 ### Communication
 * When do you need this prototype by?
-> I need the prototype by Friday Week 13.
+> I need the prototype by the 1st of June 2025.
 
-* What kind of games do you think are good?
-> Couch coop games appear to be simple enough to develop and can move reasonable units if done well.
+* What kind of FPS games do you think are good?
+> Classic-style FPS like Doom, Quake, Halo 1-2 and Duke Nukem. It should be a fast-paced level encompassing full 3D with responsive player movement, creating a simple yet engaging game.
 
 * Since you only need a prototype, are you happy for us to focus on gameplay and use based geometry for art assets?
-> Yes perfect, the prototype is a proof of concept, please don't waste time on creating art assets; if the game is fun with simple art assets, that is perfect. At least change the colour palette to be aesthetically pleasing though.
+> Yes, perfect. The prototype is a proof of concept. Please don't waste time creating art assets; just change the colour palette to be aesthetically pleasing. Placeholder assets like primitives and capsules are fine for this project's scope, and there is no need for custom animations; the focus should be kept on functionality and gameplay.
 
-* Do you need a menu system?
-> Well I need to be able to take this to potential investors to sell the idea. If I need to quit out of it every time I finish that will not work. It will need basic UI functionality, pausing, quitting out of game, exiting the application, returning to main menu, playing the game from main menu.
+* Do you require a menu system or UI?
+> Well, I need to be able to take this to show my classes, and if I need to quit out of it every time I finish, that will not work. The prototype should include basic UI functionality of a start menu and an in-game pause menu, quitting out of the game, exiting the application, and returning to the main menu. Since this is for a FPS, the UI should also include player health, ammo count, grenade count, and a crosshair as the essentials.
 
-* Are there any themes you think are popular or you would like to see in your game?
-> Hmm... not really. I do like dragons though! I think silly games catch people's eyes?
+* What types of control compatibility are required?
+> Keyboard and mouse will be the default controls for the game, and it is assumed that the players will know the basic controls. Rebinding controls within the game is not required, and a short document explaining the controls should be submitted alongside the prototype.
+
+* What kind of level/scene is the game taking place in?
+> Just one level is required with the theme of a training grounds to showcase the features of the game. The player should not be able to exit the level geometry, however, the layout and any obstacles are up to you.
+
+* What kind of movement and combat features should the player have?
+> The player must be able to walk around, jump, and switch between weapons. With weapons, the player should be able to fire and reload their guns and also have to ability to throw grenades. No sprinting, crouching, or melee options are required in this game.
+
+* What are the enemies required to do?
+> The enemies should wander around randomly while also following a path. When moving around, if the player is detected within the enemy's cone of vision, the enemy will look and face the player. The enemy is not required to shoot or respawn.
+
+* What should be an adjustable variable with the Unity editor?
+> Since this is a template for my class, a lot of the variables are required to be customisable within the editor. Some examples include the enemy's cone of vision, weapon properties (like the rate of fire and damage), grenade properties (like bounce and explosion radius) and player speed.
 
 ---
 
