@@ -59,7 +59,3 @@ Unfortunately, Interfaces aren't always useful as:
 - Overuse of interfaces can cause unnecessary confusion.
 - A lack of freedom in how a class implements an interface can interfere with the class's intended purpose
 - Interfaces don't share implementation, forcing each class to write its own logic, potentially leading to duplicate code.
-
-# Chosen Architecture
-
-WRITE SOMETHING HERE
