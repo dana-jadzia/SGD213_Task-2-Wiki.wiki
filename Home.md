@@ -3,9 +3,9 @@
 
 # SGD213 Client Requirements Specification
 
-This wiki discusses the client requirements for the <PROJECT_NAME> project.
+This wiki discusses the client requirements for the **Hostile Grounds** project.
 This project is being completed by **Adjective Noun Games** for Daniell.
-The handover date for the project is the 1st of June 2025. Add something
+The handover date for the project is the 1st of June 2025. 
 
 
 ## The Team
@@ -21,7 +21,7 @@ The handover date for the project is the 1st of June 2025. Add something
 
 ## Architecture
 
-This section of the wiki discusses the technical requirements for <PROJECT_NAME>, what architectural options we have considered to deliver the project, a specific architecture which we will implement, and the reasoning behind the choice.
+This section of the wiki discusses the technical requirements for Hostile Grounds, what architectural options we have considered to deliver the project, a specific architecture which we will implement, and the reasoning behind the choice.
 
 * [Architectural Options](Architectural-options)
 * [Chosen Architecture](Chosen-Architecture)
