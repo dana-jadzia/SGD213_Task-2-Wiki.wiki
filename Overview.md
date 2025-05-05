@@ -11,6 +11,8 @@ People who want a basic template of a first-person shooter game to build on and/
 
 ---
 
+
+
 # About the Client
 ## Contract Information
 Our client is looking for a single-player first-person shooter template that can be used for their classes.
@@ -29,6 +31,8 @@ The client wasn't the game to be:
 * Prototype needs to be completed by 1/6/2025
 
 ---
+
+
 
 # High-Level Concept
 Hostile Grounds is a fast-paced first-person shooter game set in a basic training grounds area with obstacles. With only one survivor left in the world, the player must train and perfect their skills for what is to come. One powerful soul will control the player and defeat all of the enemies that dare look at them.
@@ -50,6 +54,8 @@ To defeat all of the enemies within the enclosed area using any means necessary.
 
 ---
 
+
+
 # Game Context
 ## Background Context
 The situation: ** What has happened in the world for us to end up where we are? Why are we fighting these enemies? **
@@ -63,11 +69,15 @@ The situation: ** What has happened in the world for us to end up where we are? 
 
 ---
 
+
+
 # About the Team
 ## Adjective Noun Games
 | **Name** | **Email** |
 | --- | --- |
-| Dana |  |
+| Alicia Parkinson | abp015@student.usc.edu.au |
+| Dana Mison | djm067@student.usc.edu.au |
+| Melody Maddock | M_M337@student.usc.edu.au |
 
 ## Our Ideals
 * Our group name represents the fun and logical way that we approach game development
