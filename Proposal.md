@@ -7,7 +7,7 @@
 [//]: # (How will you meet the client's brief, their expectations, and their requirements.)
 
 ### Project Name
-<PROJECT_NAME>
+Hostile Grounds
 
 ### Description
 [//]: # (This is the elevator pitch, sell the idea)
