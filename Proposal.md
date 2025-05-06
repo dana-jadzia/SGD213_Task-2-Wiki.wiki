@@ -54,7 +54,7 @@ Player input will be configured using the Unity Input System.  Default configura
 | **SHOOT** | Fires currently selected weapon. | Left Mouse Button | Right Trigger |
 | **JUMP** | Character will jump vertically.  If moving at the time, the character will continue to move in that direction while jumping. | Spacebar | A |
 | **MOVE** | Character can move forwards, backwards & side to side. | A,S,W,D | Left ThumbStick |
-| **LOOK** | Controls both turning of the character on the horizontal axis & vertical angle of view | Mouse movement (y-axis inverted) | RightThumbstick | 
+| **LOOK** | Controls both turning of the character on the horizontal axis & vertical angle of view | Mouse movement (y-axis inverted) | Right Thumbstick | 
 | **SWITCH WEAPON** | Changes between the two currently selected weapons | E | Y |
 | **RELOAD** | Restores ammunition in current weapon to full if at least one magazine of that type is carried, and then magazines is reduced by one. | R | X |
 | **THROW**  | Throws a grenade.  | Q | B |
