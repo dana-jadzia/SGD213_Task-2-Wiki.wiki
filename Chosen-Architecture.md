@@ -1,6 +1,6 @@
 # Chosen Architecture
 
-This project will be built using a primarily component-oriented architecture.
+This project will be built using a primarily component-oriented architecture favoring composition over inheritance.
 
 Reasoning:
 
