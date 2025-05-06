@@ -1,39 +1,3 @@
-# Audience
-People who want a basic template of a first-person shooter game to build on and/or show to a class.
-
-## Target Audience
-* All ages
-* FPS players
-* Teachers looking to give to a class
-* For beginner gaming programmers to expand on
-* Suits casual and serious gamers
-* Hardware requirements are kept to a moderate level to increase the player base and diverse usability 
-
----
-
-
-
-# About the Client
-## Contract Information
-Our client is looking for a single-player first-person shooter template that can be used for their classes.
-The client has expressed a particular interest in FPS styles such as Doom, Halo 1-2, Quake or Duke Nukem.
-> * I'm looking for a standard Doom, Halo 1-2, Quake or Duke Nukem-style FPS template that I can use for my classes.
-> * I need some basic enemy AI that walks around and looks at the player when in range (They do not have to shoot back).
-> * The player character needs to have 2 gund that they can change between, a grenade, and basic movement.
-
-## Intentions
-The client wasn't the game to be:
-* A simple, basic FPS template
-* Basic enemy AI that walks around and looks at the player
-* The player has 2 guns and a grenade
-* The player has basic movement and UI like in a FPS
-* Proposal should be delivered by 4/5/2025
-* Prototype needs to be completed by 1/6/2025
-
----
-
-
-
 # High-Level Concept
 Hostile Grounds is a fast-paced first-person shooter game set in a basic training grounds area with obstacles. With only one survivor left in the world, the player must train and perfect their skills for what is to come. One powerful soul will control the player and defeat all of the enemies that dare look at them.
 
