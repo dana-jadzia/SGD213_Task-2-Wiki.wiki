@@ -35,7 +35,7 @@ Hostile Grounds is a fast-paced first-person shooter game set in a basic trainin
 You suddenly spawn in an unknown area full of obstacles and enemies wandering around, there is only one way out. You are just an average person, but you must practice your shooting skills to defeat all of the enemies and escape successfully.
 
 ## **The Enemies**
-The enemies are entities that wander around the map and look at the player when they detect the player in their cone of vision. They will not open fire, though.
+The enemies are entities that wander around the map and look at the player when the player enters their cone of vision. They will not open fire, as that function will not be implemented in this version.
 
 ## **The Player Goal**
 To defeat all of the enemies within the enclosed area using any means necessary.
@@ -47,7 +47,7 @@ To defeat all of the enemies within the enclosed area using any means necessary.
 
 ## Inputs & Actions
 
-Player input will be configured using the Unity Input System.  Default configuration will be provided for keyboard/mouse & game controller inputs.  Input configuration will be modifiable by the developer.
+Player input will be configured using the Unity Input System. The default configuration will be provided for keyboard/mouse & game controller inputs.  Input configuration will be modifiable by the developer.
 
 | Action | Description | Keyboard/Mouse | Controller |
 | --- | :--- | --- | --- |
@@ -67,9 +67,9 @@ Player input will be configured using the Unity Input System.  Default configura
 ### Requirements
 [//]: # (What are the requirements of the finished project?)
 * The client needs the product in 5 weeks.
-* The game must be in full 3D
+* The game must be in full 3d
 * Two weapons that the player starts with and can switch between
-    * A variety of base weapons can be created for the prototype, such as SMGs and sniper rifles
+    * A variety of base weapons can be created for the prototype, such as SMGS and sniper rifles
     * Weapons should have limited ammo, with pickups available to increase their ammo
     * The player should reload automatically
 * Implement grenade mechanics
@@ -80,8 +80,8 @@ Player input will be configured using the Unity Input System.  Default configura
 * Basic AI enemy features
     * Enemies will patrol by wandering around and following a predefined path
     * Enemies will detect and face the player when entering their cone of vision. This cone of vision should be easily adjusted in the editor
-* Aesthetically looking UI with basic FPS features like health, ammo, and crosshairs
-* Responsive player movement, allowing the player to jump, however, sprinting and crouching are **not** required
+* Aesthetic UI with basic FPS features like health, ammo, and crosshairs
+* Responsive player movement, allowing the player to jump. Sprinting and crouching are **not** required
 * A start menu and an in-game pause menu are required
 * Gameplay should be fast-paced and engaging to keep players immersed
 * Individual game rounds should be short to maintain interest
@@ -118,9 +118,9 @@ Player input will be configured using the Unity Input System.  Default configura
 [//]: # (What are you assuming based on client responses)
 * UI art does not need to be high quality, will use basic Unity UI sprites
 * Particles will be important, but since we shouldn't spend time on art, we will use standard assets or free particle assets
-* Players will know the basic movement and controls for a FPS game, therefore, a tutorial is **not** required, although a simple control document should be included for the prototype
+* Players will know the basic movement and controls for a FPS game; therefore, a tutorial is **not** required, although a simple control document should be included for the prototype
 * The player is **not** required to pick up weapons beyond the initial two they start with
-* The project will consist of one level to showcase the implemented systems and the basics of a FPS game
+* The project will consist of one level to showcase the implemented systems and the basics of an FPS game
 
 ---
 
@@ -138,7 +138,7 @@ Player input will be configured using the Unity Input System.  Default configura
 ---
 
 ## Agreement
-Work will be completed to fit the provided Statement of Works, any work outside of this arrangement will be billed at our hourly rate, or, quoted separately.\
+Work will be completed to fit the provided Statement of Works; any work outside of this arrangement will be billed at our hourly rate or quoted separately.\
 The functioning game will be submitted with all requirements completed and all expectations met before/on the due date.
 
 ## Signatures
