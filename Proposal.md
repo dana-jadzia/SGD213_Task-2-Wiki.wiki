@@ -45,6 +45,22 @@ To defeat all of the enemies within the enclosed area using any means necessary.
 * There are ammo pickups scattered around the map to increase the ammo in the guns
 * There are also grenade pickups scattered around the map
 
+## Inputs & Actions
+
+Player input will be configured using the Unity Input System.  Default configuration will be provided for keyboard/mouse & game controller inputs.  Input configuration will be modifiable by the developer.
+
+### Actions
+
+| Action | Description | Keyboard/Mouse | Controller |
+| --- | :--- | --- | --- |
+| **SHOOT** | Fires currently selected weapon. | Left Mouse Button | Right Trigger |
+| **JUMP** | Character will jump vertically.  If moving at the time, the character will continue to move in that direction while jumping. | Spacebar | A |
+| **MOVE** | Character can move forwards, backwards & side to side. | A,S,W,D | Right ThumbStick |
+| **LOOK** | Controls both turning of the character on the horizontal axis & vertical angle of view | Mouse movement (y-axis inverted) | Left Thumbstick | 
+| **SWITCH WEAPON** | Changes between the two currently selected weapons | E | Y |
+| **RELOAD** | Restores ammunition in current weapon to full if at least one magazine of that type is carried, and then magazines is reduced by one. | R | X |
+| **THROW**  | Throws a grenade.  | Q | B |
+
 ---
 
 ## Statement of Works
