@@ -49,8 +49,6 @@ To defeat all of the enemies within the enclosed area using any means necessary.
 
 Player input will be configured using the Unity Input System.  Default configuration will be provided for keyboard/mouse & game controller inputs.  Input configuration will be modifiable by the developer.
 
-### Actions
-
 | Action | Description | Keyboard/Mouse | Controller |
 | --- | :--- | --- | --- |
 | **SHOOT** | Fires currently selected weapon. | Left Mouse Button | Right Trigger |
