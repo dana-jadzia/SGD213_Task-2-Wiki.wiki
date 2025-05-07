@@ -12,16 +12,16 @@ Within game development, component architecture is used to separate tasks into s
  
 This design approach has several benefits, including:
  
-- Each class/component is focused and easy to understand.
-- Components are easy to modify, extend, or replace.
-- Well-designed components can be reused across different projects.
-- Problems are easier to isolate and fix because functionality is compartmentalised.
+* Each class/component is focused and easy to understand.
+* Components are easy to modify, extend, or replace.
+* Well-designed components can be reused across different projects.
+* Problems are easier to isolate and fix because functionality is compartmentalised.
  
 However, there are disadvantages:
 
-- You may end up managing many small scripts, which can become overwhelming.
-- More components can sometimes mean more processing at runtime.
-- Not all tasks break down cleanly into components—forcing it can lead to code duplication or convoluted logic.
+* You may end up managing many small scripts, which can become overwhelming.
+* More components can sometimes mean more processing at runtime.
+* Not all tasks break down cleanly into components—forcing it can lead to code duplication or convoluted logic.
  
 ### Inheritance
  
@@ -31,15 +31,15 @@ Inheritance programming is most often used when a game features various types of
 
 This design approach is beneficial for streamlining development through:
 
-- Logical hierarchy making the structure of the code easier to follow
-- Parent and Child classes/objects can be treated interchangeably in many cases
-- Shared code living in one place (the parent), reducing duplicate code.
+* Logical hierarchy making the structure of the code easier to follow
+* Parent and Child classes/objects can be treated interchangeably in many cases
+* Shared code living in one place (the parent), reducing duplicate code.
 
 Inheritance is not always ideal, as:
 
-- Changes to the parent can ripple throughout all child classes.
-- Deep and complex hierarchies can become difficult to manage.
-- The inflexibility of architecture can make it difficult to mix and match behaviours without relying on multiple inheritances.
+* Changes to the parent can ripple throughout all child classes.
+* Deep and complex hierarchies can become difficult to manage.
+* The inflexibility of architecture can make it difficult to mix and match behaviours without relying on multiple inheritances.
  
 ### Interfaces
 
@@ -49,13 +49,13 @@ Interfaces are commonly used as multiple classes can implement an interface with
 
 Interfaces are beneficial for:
 
-- Making code easier to maintain, restructure and test as it is modular.
-- Interfaces guarantee that classes will implement specific methods and properties
-- Classes interact directly with the interface and are not affected by each other.
-- Classes can enact multiple behaviours and capabilities, as there is no limit on how many Interfaces can be implemented.
+* Making code easier to maintain, restructure and test as it is modular.
+* Interfaces guarantee that classes will implement specific methods and properties
+* Classes interact directly with the interface and are not affected by each other.
+* Classes can enact multiple behaviours and capabilities, as there is no limit on how many Interfaces can be implemented.
 
 Unfortunately, Interfaces aren't always useful as:
 
-- Overuse of interfaces can cause unnecessary confusion.
-- A lack of freedom in how a class implements an interface can interfere with the class's intended purpose
-- Interfaces don't share implementation, forcing each class to write its own logic, potentially leading to duplicate code.
+* Overuse of interfaces can cause unnecessary confusion.
+* A lack of freedom in how a class implements an interface can interfere with the class's intended purpose
+* Interfaces don't share implementation, forcing each class to write its own logic, potentially leading to duplicate code.
